@@ -1,9 +1,9 @@
 # Proiect Testarea Sistemelor Software!
 
 ## În paginile următoare, vom prezenta:
-* ###  împărțirea în clase de echivalență, 
-* ###  analiza valorilor de frontieră, 
-* ###  partiționarea în categorii, 
+* ###  [Împărțirea în clase de echivalență](https://github.com/ProRadu/Testing-of-Software-Systems/wiki/Clase-de-echivalen%C8%9B%C4%83,-valori-de-frontier%C4%83,-parti%C8%9Bionarea-%C3%AEn-categorii), 
+* ###  [Analiza valorilor de frontieră](https://github.com/ProRadu/Testing-of-Software-Systems/wiki/Clase-de-echivalen%C8%9B%C4%83,-valori-de-frontier%C4%83,-parti%C8%9Bionarea-%C3%AEn-categorii), 
+* ###  [Partiționarea în categorii](https://github.com/ProRadu/Testing-of-Software-Systems/wiki/Clase-de-echivalen%C8%9B%C4%83,-valori-de-frontier%C4%83,-parti%C8%9Bionarea-%C3%AEn-categorii), 
 * ###  graful de acoperire,
 * ###  rapoartele generate de mutanți,
 * ###  un demo de utilizare,
