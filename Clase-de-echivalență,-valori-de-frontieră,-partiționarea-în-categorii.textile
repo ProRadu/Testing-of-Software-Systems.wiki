@@ -50,4 +50,4 @@ Deci pentru C_1, vom alege numitor să fie 0, iar pentru C_2 vom alege 2 date de
 [ImpartireClaseEchivalenta.pdf](https://github.com/ProRadu/Testing-of-Software-Systems/files/15098379/ImpartireClaseEchivalenta.pdf)
 
 Referințe:
-[1] "Sorina Nicoleta Preduț, Cursul 1 - „Functional Testing(1)”, An universitar 2023-2024":https://drive.google.com/drive/folders/1sRNNRv5pMkCdIwQbxomNWxquFL78zsqP
+[1] "Sorina Nicoleta Preduț, Cursul 1 - „Functional Testing(1)”, An universitar 2023-2024":https://drive.google.com/file/d/14oz96NsBJeAbViwTF38W0z7UbpSkJjHY/view
