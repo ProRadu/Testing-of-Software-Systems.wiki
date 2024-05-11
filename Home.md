@@ -4,7 +4,7 @@
 * ###  [Împărțirea în clase de echivalență](https://github.com/ProRadu/Testing-of-Software-Systems/wiki/Clase-de-echivalen%C8%9B%C4%83,-valori-de-frontier%C4%83,-parti%C8%9Bionarea-%C3%AEn-categorii), 
 * ###  [Analiza valorilor de frontieră](https://github.com/ProRadu/Testing-of-Software-Systems/wiki/Clase-de-echivalen%C8%9B%C4%83,-valori-de-frontier%C4%83,-parti%C8%9Bionarea-%C3%AEn-categorii), 
 * ###  [Partiționarea în categorii](https://github.com/ProRadu/Testing-of-Software-Systems/wiki/Clase-de-echivalen%C8%9B%C4%83,-valori-de-frontier%C4%83,-parti%C8%9Bionarea-%C3%AEn-categorii), 
-* ###  graful fluxlui de control CFG,
+* ###  Graful fluxlui de control CFG,
 * ###  [Rapoarte generate de mutanți](https://github.com/ProRadu/Testing-of-Software-Systems/wiki/Rapoarte-mutan%C8%9Bi),
-* ###  un demo de utilizare,
-* ###  raportul utilizării unui tool de AI pentru a verifica capabilitățile acestuia.
+* ###  Demo de utilizare,
+* ###  Raportul utilizării unui tool de AI pentru a verifica capabilitățile acestuia.
