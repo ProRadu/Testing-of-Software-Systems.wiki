@@ -1,22 +1,22 @@
-Domeniul de intrări pentru programul general:
+Domeniul de intrări pentru programul general[1]:
 Există 2 intrări:
 
 •	Un întreg „numar1”
 •	Un întreg „numar2”
 
 Cele două numere întregi nu au restricții din punct de vedere al domeniului în care se află și al problemelor în care sunt folosite, exceptând cazul împărțirii a două numere. Astfel, vom folosi partiționarea în categorii și vom analiza doar funția de împărțire. Pentru acest caz, vom împărți în clase de echivalență.
-Există 2 intrări pentru funcția de împărțire:
+Există 2 intrări pentru funcția de împărțire[1]:
 
 •	Un întreg „numarator”
 •	Un întreg „numitor”
 
 Numitorul unei împărțiri trebuie să fie diferit de zero în cazul unei împărțiri unde nu se tratează cazuri de nedeterminare, iar cum calculatorul nu ne permite să lucrăm cu astfel de cazuri în mod pur matematic, suntem restricționați de domeniu Întreg al variabilelor de tip „int” din Java. Astfel, rămâne de tratat cazul în care variabila „numitor” poate avea valoarea 0.
-Pentru „numitor”, se disting 2 clase de echivalență:
+Pentru „numitor”, se disting 2 clase de echivalență[1]:
 
 •	N_1 = {numitor | numitor != 0}
 •	N_2 = {numitor | numitor == 0}
 
-Domeniul de ieșiri pentru funcția de împărțire:
+Domeniul de ieșiri pentru funcția de împărțire[1]:
 
 •	Un mesaj care indică utilizatorului că nu se poate efectua împărțirea la 0
 •	Rezultatul împărțirii prezentat sub forma unui string în care se regăsesc toate cele 3 elemente componente, numărătorul, numitorul și rezultatul.
@@ -28,12 +28,12 @@ Acestea sunt folosite pentru a împărți domeniul de intrare în 2 clase:
 
 
 
-Clasele de echivalență pentru întreaga funcție de împărțire se pot obține ca o combinație a claselor individuale. Observăm că în ambele cazuri individuale, variabila condițională este aceeași, și anume „numitor”. Astfel, putem restrânge clasele de echivalență ale întregii funcții la doar 2 cazuri:
+Clasele de echivalență pentru întreaga funcție de împărțire se pot obține ca o combinație a claselor individuale[1]. Observăm că în ambele cazuri individuale, variabila condițională este aceeași, și anume „numitor”. Astfel, putem restrânge clasele de echivalență ale întregii funcții la doar 2 cazuri:
 
 •	C_1 = {(numarator, numitor) | numitor in N_2}
 •	C_2 = {(numarator, numitor) | numitor in N_1}
 
-Analiza valorilor de frontieră pentru funcția de împărțire:
+Analiza valorilor de frontieră pentru funcția de împărțire[1]:
 Pentru „numitor”:
 
 •	N_1: 0
@@ -48,3 +48,6 @@ Deci pentru C_1, vom alege numitor să fie 0, iar pentru C_2 vom alege 2 date de
 •	c_2:( numarator.rand,-1), (numarator.rand,1)
 
 [ImpartireClaseEchivalenta.pdf](https://github.com/ProRadu/Testing-of-Software-Systems/files/15098379/ImpartireClaseEchivalenta.pdf)
+
+Referințe:
+[1] Sorina Nicoleta Preduț, Cursul 1 - „Functional Testing(1)”, An universitar 2023-2024
