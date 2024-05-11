@@ -7,4 +7,4 @@
 * ###  [Graful fluxului de control CFG](https://github.com/ProRadu/Testing-of-Software-Systems/wiki/Graful-fluxlui-de-control-CFG),
 * ###  [Rapoarte generate de mutanți](https://github.com/ProRadu/Testing-of-Software-Systems/wiki/Rapoarte-mutan%C8%9Bi),
 * ###  Demo de utilizare,
-* ###  [Raportul utilizării unui tool de AI pentru a verifica capabilitățile acestuia.](https://github.com/ProRadu/Testing-of-Software-Systems/wiki/Raportul utilizării unui tool de AI pentru a verifica capabilitățile acestuia)
+* ###  [Raportul utilizării unui tool de AI pentru a verifica capabilitățile acestuia.](https://github.com/ProRadu/Testing-of-Software-Systems/wiki/Raportul utilizării unui tool de AI pentru a verifica capabilitățile acestuia),
