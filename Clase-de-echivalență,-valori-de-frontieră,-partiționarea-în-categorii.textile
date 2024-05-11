@@ -1,11 +1,11 @@
-Domeniul de intrări pentru programul general [1] :
+Domeniul de intrări pentru programul general[1](https://drive.google.com/file/d/14oz96NsBJeAbViwTF38W0z7UbpSkJjHY/view) :
 Există 2 intrări:
 
 •	Un întreg „numar1”
 •	Un întreg „numar2”
 
 Cele două numere întregi nu au restricții din punct de vedere al domeniului în care se află și al problemelor în care sunt folosite, exceptând cazul împărțirii a două numere. Astfel, vom folosi partiționarea în categorii și vom analiza doar funția de împărțire. Pentru acest caz, vom împărți în clase de echivalență.
-Există 2 intrări pentru funcția de împărțire [[1]] :
+Există 2 intrări pentru funcția de împărțire[1]:
 
 •	Un întreg „numarator”
 •	Un întreg „numitor”
