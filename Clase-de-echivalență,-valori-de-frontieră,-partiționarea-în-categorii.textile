@@ -44,7 +44,7 @@ Pentru „numarator”:
 
 •	Se alege o valoare arbitrară care să se afle în intervalul variabilei corespunzătoare tipului de date „int”.
 Deci pentru C_1, vom alege numitor să fie 0, iar pentru C_2 vom alege 2 date de test numitor să fie -1 și 1, iar numarator să fie un număr aleator în toate cele 3 cazuri:
-•	C_1:(numarator.rand,0)
-•	C_2:( numarator.rand,-1), (numarator.rand,1)
+•	c_1:(numarator.rand,0)
+•	c_2:( numarator.rand,-1), (numarator.rand,1)
 
 [ImpartireClaseEchivalenta.pdf](https://github.com/ProRadu/Testing-of-Software-Systems/files/15098379/ImpartireClaseEchivalenta.pdf)
